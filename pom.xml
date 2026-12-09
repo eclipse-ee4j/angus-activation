@@ -34,7 +34,7 @@
     <properties>
         <spec.version>2.2</spec.version>
         <spec.title>Jakarta Activation Specification</spec.title>
-        <activation-api.version>2.2.0-M2</activation-api.version>
+        <activation-api.version>2.2.0-M3</activation-api.version>
         <angus-activation.version>${project.version}</angus-activation.version>
         <graal.sdk.version>25.6.5.1</graal.sdk.version>
 
